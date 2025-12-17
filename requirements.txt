@@ -1,0 +1,104 @@
+GOAL
+Scrape every .pdf book from: https://www.kalamullah.com/
+For each PDF, collect the associated metadata and export a structured dataset.
+DATA TO COLLECT (PER PDF)
+For each PDF file found, return an object/row with:
+book_name: name/title of the book
+source_url: direct PDF URL
+book_author: author name (if available on the page)
+book_summary: summary/description text (if available on the page)
+If book_summary is not available, return null / empty string. Do NOT guess missing fields.
+SCOPE / COVERAGE
+Must crawl the entire site and discover all pages that contain PDF links.
+Include PDFs across category pages and sub-pages (not only the main index pages).
+Collect ALL unique PDF URLs found on the site.
+Avoid duplicates (same PDF linked from multiple pages).
+OUTPUT REQUIREMENTS
+Deliver the output as a single folder containing:
+Every PDF file (one copy each, deduplicated)
+A corresponding metadata JSON file for each PDF
+Folder rules:
+Put all files into ONE folder (no subfolders required).
+For every Some Book.pdf  there must be a Some Book.json  in the same folder.
+The PDF and JSON must have the exact same base filename.
+Each .json  file should contain:
+book_name
+source_url
+book_author
+book_summary
+If book_author or book_summary is not available, use null / empty string.
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+1
+Example pair:
+Example Book Title.pdf
+Example Book Title.json
+Example JSON:
+{
+"book_name": "Example Book Title",
+"source_url": "https://www.kalamullah.com/path/to/book.pdf",
+"book_author": "Author Name",
+"book_summary": "Short description from the page..."
+}
+QUALITY / ACCEPTANCE CRITERIA
+Dataset includes all reachable PDF links from within kalamullah.com.
+URLs are deduplicated (unique PDFs).
+Each row must include at least:
+book_name
+source_url
+book_author
+book_summary included only when available on the site.
+Provide a short summary report:
+total PDFs found
+total unique PDFs
+count with summary
+any pages that could not be crawled (if applicable)
+TECHNICAL REQUIREMENTS
+Script-based solution (Python or Node.js acceptable).
+Repeatable: I should be able to re-run the scraper later.
+Respectful crawling: rate limiting / delays, avoid hammering the server.
+Code should be clean and reasonably documented.
+DELIVERABLES
+Source code (zip or repository link)
+Output dataset (JSON)
+Short instructions on how to run (dependencies + command)
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+2
+Summary report (counts listed above)
+• 
+3

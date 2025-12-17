@@ -1,0 +1,42 @@
+2025-12-17 01:13:16,592 - INFO - Loaded 10 PDFs from saved state
+2025-12-17 01:13:16,592 - INFO - 
+==================================================
+2025-12-17 01:13:16,592 - INFO - PHASE 2: DOWNLOADING PDFs
+2025-12-17 01:13:16,592 - INFO - ==================================================
+2025-12-17 01:13:16,592 - INFO - Starting download of 10 PDFs
+2025-12-17 01:13:16,592 - INFO - Initializing Chrome driver...
+2025-12-17 01:13:19,171 - INFO - patching driver executable C:\Users\harisrehman\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-12-17 01:13:20,717 - INFO - Chrome driver initialized
+2025-12-17 01:13:20,717 - INFO - Getting cookies from main site...
+2025-12-17 01:13:30,678 - INFO - Waiting for Cloudflare...
+2025-12-17 01:14:00,684 - INFO - Downloaded: Belief_in_Allah_Belief_in_Allah_In_the_Light_of_the_Qur_an_and_Sunnah (14.85 MB)
+2025-12-17 01:14:03,660 - ERROR - HTTP 403: The_Day_of_Resurrection_The_Day_of_Resurrection
+2025-12-17 01:14:03,665 - INFO - Requests failed. Retrying with browser: The_Day_of_Resurrection_The_Day_of_Resurrection
+2025-12-17 01:14:03,665 - INFO - Navigating to PDF: https://www.kalamullah.com/Books/The Day of Resurrection.pdf
+2025-12-17 01:14:19,170 - INFO - Found recent file: The Day of Resurrection.pdf
+2025-12-17 01:14:22,186 - ERROR - HTTP 403: Divine_Will_and_Predestination_JinnDevils
+2025-12-17 01:14:22,188 - INFO - Requests failed. Retrying with browser: Divine_Will_and_Predestination_JinnDevils
+2025-12-17 01:14:22,189 - INFO - Navigating to PDF: https://www.kalamullah.com/Books/JinnDevils.pdf
+2025-12-17 01:14:37,312 - INFO - Found recent file: JinnDevils.pdf
+2025-12-17 01:14:40,958 - INFO - Downloaded: The_Minor_Resurrection_The_Minor_Ressurection_V5_Umar_S_al_Ashqar_High_Quality (0.00 MB)
+2025-12-17 01:14:43,575 - ERROR - HTTP 403: The_Messengers_and_the_Messages_The_Messengers_and_the_Messages
+2025-12-17 01:14:43,576 - INFO - Requests failed. Retrying with browser: The_Messengers_and_the_Messages_The_Messengers_and_the_Messages
+2025-12-17 01:14:43,576 - INFO - Navigating to PDF: https://www.kalamullah.com/Books/The Messengers and the Messages.pdf
+2025-12-17 01:14:59,139 - INFO - Found recent file: The Messengers and the Messages.pdf
+2025-12-17 01:15:02,237 - ERROR - HTTP 403: The_World_of_the_Noble_Angels_The_World_of_the_Noble_Angels
+2025-12-17 01:15:02,241 - INFO - Requests failed. Retrying with browser: The_World_of_the_Noble_Angels_The_World_of_the_Noble_Angels
+2025-12-17 01:15:02,242 - INFO - Navigating to PDF: https://www.kalamullah.com/Books/The World of the Noble Angels.pdf
+2025-12-17 01:15:17,745 - INFO - Found recent file: The World of the Noble Angels.pdf
+2025-12-17 01:15:20,439 - ERROR - HTTP 403: Islamic_Creed_Series_Paradise_Hell_V7_Umar_S_al_Ashqar
+2025-12-17 01:15:20,441 - INFO - Requests failed. Retrying with browser: Islamic_Creed_Series_Paradise_Hell_V7_Umar_S_al_Ashqar
+2025-12-17 01:15:20,441 - INFO - Navigating to PDF: https://www.kalamullah.com/Books/Paradise-Hell-V7-Umar-S.-al-Ashqar.pdf
+2025-12-17 01:15:35,573 - INFO - Found recent file: Paradise-Hell-V7-Umar-S.-al-Ashqar.pdf
+2025-12-17 01:16:21,568 - INFO - Downloaded: A_Word_for_Word_Meaning_of_The_Quran_3_Volume_Set_AWordForWordMeaningOtTheQuran_1 (71.50 MB)
+2025-12-17 01:16:24,242 - ERROR - HTTP 403: Tafseer_As_Sadi_10_Volume_Set_Tafseer_As_Sadi_Volume_1_Juz_1_3
+2025-12-17 01:16:24,243 - INFO - Requests failed. Retrying with browser: Tafseer_As_Sadi_10_Volume_Set_Tafseer_As_Sadi_Volume_1_Juz_1_3
+2025-12-17 01:16:24,243 - INFO - Navigating to PDF: https://www.kalamullah.com/Books/Tafseer-As-Sadi-Volume-1-Juz-1-3.pdf
+2025-12-17 01:16:39,893 - INFO - Found recent file: Tafseer-As-Sadi-Volume-1-Juz-1-3.pdf
+2025-12-17 01:16:42,481 - ERROR - HTTP 403: In_the_Shade_of_the_Quran_appendix
+2025-12-17 01:16:42,482 - INFO - Requests failed. Retrying with browser: In_the_Shade_of_the_Quran_appendix
+2025-12-17 01:16:42,482 - INFO - Navigating to PDF: https://www.kalamullah.com/Books/InTheShadeOfTheQuranSayyidQutb/appendix.pdf
+2025-12-17 01:16:57,996 - INFO - Found recent file: appendix.pdf

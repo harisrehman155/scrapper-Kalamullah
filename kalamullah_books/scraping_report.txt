@@ -1,0 +1,22 @@
+============================================================
+KALAMULLAH.COM PDF SCRAPER - SUMMARY REPORT
+Generated: 2025-12-16 14:52:52
+============================================================
+
+SCRAPING SUMMARY
+----------------------------------------
+Total pages visited: 3368
+Total unique PDFs found: 2946
+PDFs with author info: 836
+PDFs with summary: 1142
+Failed URLs: 65
+
+DOWNLOAD SUMMARY
+----------------------------------------
+Successfully downloaded: 0
+Skipped (already exists): 0
+Failed downloads: 0
+
+
+============================================================
+END OF REPORT

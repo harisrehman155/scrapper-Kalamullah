@@ -1,0 +1,247 @@
+Found 49 sections with id='attributes'
+
+=== Section 1 ===
+  - This is a NAVIGATION section (skipping)
+
+=== Section 2 ===
+  - Collection: Islamic Creed Series
+  - Found 8 <li> elements
+    [1] Belief in Allah -> belief-in-allah.html
+    [2] The Day of Resurrection -> day-of-resurrection.html
+    [3] Divine Will and Predestination -> predestination.html
+
+=== Section 3 ===
+  - Collection: Word for Word Meaning of The Quran (3 Volume Set)
+  - Found 1 <li> elements
+    [1] Download -> word-for-word-meaning-of-quran.html
+
+=== Section 4 ===
+  - Collection: Tafseer As-Sa'di (10 Volume Set)
+  - Found 1 <li> elements
+    [1] Download -> tafseer-as-sadi.html
+
+=== Section 5 ===
+  - Collection: Fi Dhilal Al Qur'an - Sayyid Qutb (18 Volumes)
+  - Found 1 <li> elements
+    [1] Download -> shade-of-the-quran.html
+
+=== Section 6 ===
+  - Collection: Riyad-us-Saliheen
+  - Found 0 <li> elements
+
+=== Section 7 ===
+  - Collection: Al-Lulu Wal Marjan - Perals & Corals (2 Vol. Set)
+  - Found 1 <li> elements
+    [1] Download -> pearls-corals.html
+
+=== Section 8 ===
+  - Collection: Fatawa Islamiyah (Islamic Verdicts) 8 Volumes
+  - Found 1 <li> elements
+    [1] Download -> fatwa-islamiyah.html
+
+=== Section 9 ===
+  - Collection: Islamic Verdicts on the Pillars of Islam (2 Vol. Set)
+  - Found 1 <li> elements
+    [1] Download -> islamic-verdicts.html
+
+=== Section 10 ===
+  - Collection: Islamic Jurisprudence Concerning Muslim Women (3 Volumes)
+  - Found 1 <li> elements
+    [1] Download -> jurisprudence-concerning-muslim-women.html
+
+=== Section 11 ===
+  - Collection: Mukhtasar Minhaj al-Qasidin
+  - Found 1 <li> elements
+    [1] Download -> minhaj-al-qasidin.html
+
+=== Section 12 ===
+  - Collection: History of Islam (3 Volumes)
+  - Found 1 <li> elements
+    [1] Read More... -> history-of-islam.html
+
+=== Section 13 ===
+  - Collection: The History of al-Tabari
+  - Found 1 <li> elements
+    [1] Read More... -> tabari.html
+
+=== Section 14 ===
+  - Collection: Noble Life of The Prophet (3 Vols)
+  - Found 1 <li> elements
+    [1] Download -> noble-life-of-the-prophet.html
+
+=== Section 15 ===
+  - Collection: Golden Series of the Prophets Companions (Set of 18 books)
+  - Found 1 <li> elements
+    [1] Read More... -> golden-series.html
+
+=== Section 16 ===
+  - Collection: Abu Bakr al Siddiq : His Life and Times
+  - Found 1 <li> elements
+    [1] Download E-Book -> abu-bakr.html
+
+=== Section 17 ===
+  - Collection: Ummar Ibn Alkhataab - His Life and Times
+  - Found 1 <li> elements
+    [1] Download E-Book -> umar-ibn-alkhattab.html
+
+=== Section 18 ===
+  - Collection: Uthman Ibn Affan (R) - Dhun-Noorayn
+  - Found 1 <li> elements
+    [1] Download E-Book -> uthman.html
+
+=== Section 19 ===
+  - Collection: 'Ali ibn Abi Talib (R)
+  - Found 1 <li> elements
+    [1] Download E-Book -> ali-ibn-abi-talib.html
+
+=== Section 20 ===
+  - Collection: Al-'Aqidah Al-Wasitiyyah (2 Vol. Set)
+  - Found 1 <li> elements
+    [1] Download -> al-aqidah-al-wasitiyyah.html
+
+=== Section 21 ===
+  - Collection: Minhaj Al-Muslim (2 Vol. Set)
+  - Found 1 <li> elements
+    [1] Download -> minhaj-al-muslim.html
+
+=== Section 22 ===
+  - Collection: Islamic Education Series Grades 1-12
+  - Found 1 <li> elements
+    [1] Read More... -> islamic-education.html
+
+=== Section 23 ===
+  - Collection: Ar-Raheeq Al-Makhtum (The Sealed Nectar)
+  - Found 1 <li> elements
+    [1] Download -> sealed-nectar.html
+
+=== Section 24 ===
+  - Collection: Healing with the Medicine of the Prophet
+  - Found 1 <li> elements
+    [1] Download -> medicine-of-the-prophet.html
+
+=== Section 25 ===
+  - Collection: End of the World
+  - Found 1 <li> elements
+    [1] Download -> theendoftheworld.html
+
+=== Section 26 ===
+  - Collection: Enjoy Your Life
+  - Found 1 <li> elements
+    [1] Download -> arifi-enjoy-your-life.html
+
+=== Section 27 ===
+  - Collection: Atlas of the Quran
+  - Found 1 <li> elements
+    [1] Download -> the-atlas-of-the-quran.html
+
+=== Section 28 ===
+  - Collection: Don't Be Sad
+  - Found 1 <li> elements
+    [1] Download -> https://archive.org/download/DontBeSad_201312/Dont%20Be%20Sad.pdf
+
+=== Section 29 ===
+  - Collection: The Islamic Awakening
+  - Found 1 <li> elements
+    [1] Download -> the-islamic-awakening.html
+
+=== Section 30 ===
+  - Collection: Al-Wala wal-Bara
+  - Found 1 <li> elements
+    [1] Part 1 -> Books/alWalaawalBaraa1.pdf
+
+=== Section 31 ===
+  - Collection: The Jinn & Human Sickness
+  - Found 1 <li> elements
+    [1] Download -> https://archive.org/download/TheJinnAndHumanSickness/The%20Jinn%20And%20Human%20Sickness.pdf
+
+=== Section 32 ===
+  - Collection: How To Protect Yourself From Jinn & Shaytaan
+  - Found 1 <li> elements
+    [1] Download -> Books/How to Protect Yourself From Jinn And Shaytaan.pdf
+
+=== Section 33 ===
+  - Collection: The Journey to Allah
+  - Found 1 <li> elements
+    [1] Download -> Books/The Journey To Allah.pdf
+
+=== Section 34 ===
+  - Collection: Return of the Pharaoh: Memoirs in Nasirs Prison
+  - Found 1 <li> elements
+    [1] Download -> Books/Return of The Pharaoh.pdf
+
+=== Section 35 ===
+  - Collection: The Spiritual Cure
+  - Found 1 <li> elements
+    [1] Download -> Books/The Spiritual Cure.pdf
+
+=== Section 36 ===
+  - Collection: Men and The Universe
+  - Found 1 <li> elements
+    [1] Download -> https://archive.org/download/MenAndTheUniverse-reflectionsOfIbnAl-qayyim/MenTheUniverse-ReflectionsOfIbnAl-qayyem.pdf
+
+=== Section 37 ===
+  - Collection: Stories of the Prophets (Ibn Kathir)
+  - Found 1 <li> elements
+    [1] Download -> Books/Stories Of The Prophets By Ibn Kathir.pdf
+
+=== Section 38 ===
+  - Collection: The Exquisite Pearl
+  - Found 1 <li> elements
+    [1] Download -> Books/Exquisite Pearl.pdf
+
+=== Section 39 ===
+  - Collection: Book of the End - Great Trials & Tribulations
+  - Found 1 <li> elements
+    [1] Download -> book-of-the-end.html
+
+=== Section 40 ===
+  - Collection: Provisions for the Hereafter (Zaad Al-Ma'ad)
+  - Found 1 <li> elements
+    [1] Download -> zaad-al-maad.html
+
+=== Section 41 ===
+  - Collection: Great Women of Islam
+  - Found 1 <li> elements
+    [1] Download -> Books/Great Women of Islam.pdf
+
+=== Section 42 ===
+  - Collection: In the Early Hours: Reflections on Spiritual and Self Development
+  - Found 1 <li> elements
+    [1] Download -> http://www.archive.org/download/InTheEarlyHoursReflectionsOnSpiritualAndSelfDevelopment/InTheEarlyHours.pdf
+
+=== Section 43 ===
+  - Collection: Kitab At-Tauhid
+  - Found 2 <li> elements
+    [1] Kitab at-Tauhid - Book of Monotheism -> Books/Kitab-At-Tauhid-The-Book-of-Monotheism-Sh.-Muhammad-bin-Abdul-Wahhab.pdf
+    [2] Kitab at-Tauhid - in Color -> Books/Kitab-At-Tauhid-color-Sh.-Muhammad-bin-Abdul-Wahhab.pdf
+
+=== Section 44 ===
+  - Collection: Fortress of the Muslim (Hisnul-Muslim)
+  - Found 1 <li> elements
+    [1] Download -> Books/fortress_of_the_muslim.pdf
+
+=== Section 45 ===
+  - Collection: Milestones
+  - Found 2 <li> elements
+    [1] Download -> Books/MILESTONES.pdf
+    [2] Special Edition -> Books/Milestones Special Edition.pdf
+
+=== Section 46 ===
+  - Collection: A Brief Illustrated Guide to Understanding Islam
+  - Found 1 <li> elements
+    [1] Download -> Books/islam-guide.pdf
+
+=== Section 47 ===
+  - Collection: In Pursuit of Allahs Pleasure
+  - Found 1 <li> elements
+    [1] Download -> Books/AllahsPleasure.pdf
+
+=== Section 48 ===
+  - Collection: Tafsir Ibn Kathir
+  - Found 1 <li> elements
+    [1] Download -> Books/Tafsir Ibn Kathir all 10 volumes.pdf
+
+=== Section 49 ===
+  - Collection: Khalid Bin Al-Waleed (Sword of Allah)
+  - Found 1 <li> elements
+    [1] Download PDF -> Books/KhalidWaleed.pdf
